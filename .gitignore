@@ -1,0 +1,25 @@
+# Model ağırlıkları
+*.h5
+*.keras
+*.pt
+
+# BraTS verisi (lisans gereği paylaşılmaz)
+data/
+datasets/
+*.nii
+*.nii.gz
+
+# Eğitim çıktıları
+*.csv
+outputs/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Sistem
+.DS_Store
+Thumbs.db
+.env
